@@ -170,6 +170,7 @@
 | 37 | 1237A | Balanced Rating Changes |
 | 38 | 1955B | Progressive Square |
 | 39 | 1359B | New Threatre Square |
+| 40 | 2004B | Game with Doors |
 
 ---
 
