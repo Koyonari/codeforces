@@ -171,6 +171,9 @@
 | 38 | 1955B | Progressive Square |
 | 39 | 1359B | New Threatre Square |
 | 40 | 2004B | Game with Doors |
+| 41 | 1765M | Minimum LCM |
+| 42 | 450A | Jzzhu and Children |
+| 43 | | |
 
 ---
 
