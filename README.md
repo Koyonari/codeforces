@@ -173,7 +173,7 @@
 | 40 | 2004B | Game with Doors |
 | 41 | 1765M | Minimum LCM |
 | 42 | 450A | Jzzhu and Children |
-| 43 | | |
+| 43 | 584A | Olesya and Rodion |
 
 ---
 
