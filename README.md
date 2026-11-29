@@ -174,6 +174,8 @@
 | 41 | 1765M | Minimum LCM |
 | 42 | 450A | Jzzhu and Children |
 | 43 | 584A | Olesya and Rodion |
+| 44 | 1913B | Swap and Delete |
+| 45 | 339B | Xenia and Ringroad |
 
 ---
 
