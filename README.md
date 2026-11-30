@@ -127,7 +127,7 @@
 
 ---
 
-### Difficulty 1000 — 32 / 50
+### Difficulty 1000 — 46 / 50
 
 | # | ID | Problem |
 |---|----|---------|
@@ -177,6 +177,8 @@
 | 44 | 1913B | Swap and Delete |
 | 45 | 339B | Xenia and Ringroad |
 | 46 | 230A | Dragons |
+| 47 | 131A | cAPS lOCK |
+| 48 |  |  |
 
 ---
 
