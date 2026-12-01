@@ -127,7 +127,7 @@
 
 ---
 
-### Difficulty 1000 — 46 / 50
+### Difficulty 1000 — 48 / 50
 
 | # | ID | Problem |
 |---|----|---------|
@@ -178,7 +178,7 @@
 | 45 | 339B | Xenia and Ringroad |
 | 46 | 230A | Dragons |
 | 47 | 131A | cAPS lOCK |
-| 48 |  |  |
+| 48 | 479A | Expression |
 
 ---
 
