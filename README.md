@@ -127,7 +127,7 @@
 
 ---
 
-### Difficulty 1000 — 48 / 50
+### Difficulty 1000 — 50 / 50
 
 | # | ID | Problem |
 |---|----|---------|
@@ -179,6 +179,8 @@
 | 46 | 230A | Dragons |
 | 47 | 131A | cAPS lOCK |
 | 48 | 479A | Expression |
+| 49 | 579A | Raising Bacteria |
+| 50 | 43A | Football |
 
 ---
 
