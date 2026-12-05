@@ -184,12 +184,13 @@
 
 ---
 
-### Difficulty 1100 — 2 / 50
+### Difficulty 1100 — 3 / 50
 
 | # | ID | Problem |
 |---|----|---------|
 | 1 | 158B | Taxi |
 | 2 | 456A | Laptops |
+| 3 | 1327A | Sum of Odd Integers |
 
 ## Contests Participated
 
