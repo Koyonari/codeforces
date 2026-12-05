@@ -184,6 +184,13 @@
 
 ---
 
+### Difficulty 1100 — 2 / 50
+
+| # | ID | Problem |
+|---|----|---------|
+| 1 | 158B | Taxi |
+| 2 | 456A | Laptops |
+
 ## Contests Participated
 
 | # | ID | Problem |
