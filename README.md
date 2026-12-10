@@ -1,4 +1,4 @@
-# Competitive Programming Practice
+# CP Practice
 
 ## Plan
 
