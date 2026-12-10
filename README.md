@@ -1,7 +1,8 @@
-# Competitive Programming Practice (Mainly Codeforces)
+# Competitive Programming Practice
 
 ## Plan
 
+- Primarily be doing codeforces for practice
 - **50 problems per difficulty level** before advancing (800 → 900 → 1000 → ...)
 - At each difficulty tier, also drill **weak topics** at that rating before moving on
 - Participate in **contests** throughout
