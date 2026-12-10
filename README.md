@@ -1,11 +1,14 @@
-# Codeforces Practice
+# Competitive Programming Practice (Mainly Codeforces)
 
 ## Plan
 
-- aim for **5 problems per day**
 - **50 problems per difficulty level** before advancing (800 → 900 → 1000 → ...)
 - At each difficulty tier, also drill **weak topics** at that rating before moving on
 - Participate in **contests** throughout
+- Doing questions while reading: 
+1. Competitive Programming 4 Book 1 & 2 by Felix Halim, Steven Halim, Suhendry Effendy
+2. Competitive Programmer's Handbook by Antii Laaksonen
+3. cp-algorithms.com
 
 ## Progress - Currently serving National Service, not as active
 
