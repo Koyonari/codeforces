@@ -196,6 +196,17 @@
 | 2 | 456A | Laptops |
 | 3 | 1327A | Sum of Odd Integers |
 | 4 | 519B | A and B and Compilation Errors |
+| 5 | 633A | Ebony and Ivory |
+
+---
+
+### Difficulty 1600 — 1 / 50
+
+| # | ID | Problem |
+|---|----|---------|
+| 1 | 1458A | Row GCD |
+
+---
 
 ## Contests Participated
 
