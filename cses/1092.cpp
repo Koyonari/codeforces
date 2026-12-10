@@ -1,25 +1,27 @@
 using namespace std;
 #include <bits/stdc++.h>
 
+#define ll long long
+
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int n;
+    ll n;
     cin >> n;
-    vector<int> vec;
+    vector<ll> vec;
     for (int i = 0; i < n; i++) {
         vec.push_back(i+1);
     }
-    int sum = (n+1)/2  * n;
+    ll sum = n * (n+1)/2;
     if (sum % 2 == 1)
     {
         cout << "NO";    
     }
     else {
-        int expected = sum/2;
+        ll expected = sum/2;
         cout << "YES\n";
-        vector<int> first, second;
+        vector<ll> first, second;
         for (int i = n; i >= 1; i--) {
             if (i <= expected) {
                 expected -= i;
